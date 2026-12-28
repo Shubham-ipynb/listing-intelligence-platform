@@ -93,7 +93,7 @@ quadratic inner loop does not care how many workers you add.
 Four marketplaces, each with health, multi-pincode and review tooling, plus a natural-language query
 tool, scheduler and activity log.
 
-![Workspace](docs/dashboard.png)
+![Workspace](docs/workspace.png)
 
 ### Run configuration
 Three panels: what to extract, which fields, and what it will cost. Login-required fields are flagged
