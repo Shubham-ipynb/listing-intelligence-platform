@@ -124,6 +124,44 @@ explicitly. The run is costed before it is launched.
 **In production:** 20 internal users · 4 marketplaces · ~30 extractable fields · 193 release checks ·
 a 1,083-product job reduced from 9 hours to 18 minutes.
 
+## More of the interface
+
+**Traffic analytics**
+
+![admin_marketing__traffic](docs/admin_marketing__traffic.png)
+
+**Natural-language queries**
+
+![ai_home](docs/ai_home.png)
+
+**Documentation**
+
+![docs](docs/docs.png)
+
+**Features**
+
+![features](docs/features.png)
+
+**Guide**
+
+![guide](docs/guide.png)
+
+**Marketing**
+
+![marketing](docs/marketing.png)
+
+**Marketplaces**
+
+![marketplace](docs/marketplace.png)
+
+**Tool reference**
+
+![tools_reference](docs/tools_reference.png)
+
+**Use cases**
+
+![usecase](docs/usecase.png)
+
 ---
 
 *Design write-up only. No source code, credentials, employer data or client data are published here.
